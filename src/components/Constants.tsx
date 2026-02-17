@@ -27,14 +27,14 @@ export const ABOUT_CONSTANTS = {
 };
 
 export const HERO_CONSTANTS = {
-  title: "Building the",
-  highlightedWord: "Future",
-  subtitle: "Developer. Creator. Problem Solver.",
+  eyebrow: "Engineer, Builder, Collaborator",
+  name: "Kyle Snow",
+  subtitle: "Building scalable services, resilient event-driven workflows, and high-trust engineering foundations.",
   ctaButtons: {
     primary: "Get in Touch",
     secondary: "View Resume"
   },
-  scrollPrompt: "Scroll to explore"
+  supportingLine: "Explore selected projects, technical work, and outcomes from building production systems."
 };
 
 export const RESUME_CONSTANTS = {
